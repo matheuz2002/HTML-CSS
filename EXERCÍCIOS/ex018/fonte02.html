@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonte Externas</title>
+    <style>
+        @font-face {
+            font-family:'love';
+            src: url('love larry.ttf')format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            /*
+             Tipos de formato ()
+                -truetype (ttf)
+                -opentype (otf)
+                -embedded opentype
+                true type aat (apple advanced typography)
+                svg
+            */
+        }
+        body
+        {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1{
+            font-family: 'love', Times, serif;
+            font-size: 3em;
+        }
+    </style>
+</head>
+<body>
+    <h1>Título</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempora expedita maxime nam. At suscipit tempore quae est in. Nesciunt, delectus sed minus molestiae dolore neque consequatur suscipit illum autem vel.</p>
+</body>
+</html>
